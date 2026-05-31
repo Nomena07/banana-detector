@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+banane_env/
+.venv/
+
+# PyTorch
+*.pth
+*.pt
+*.pkl
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Données (trop lourdes)
+data/
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.mp4
+
+# Modèles
+*.h5
+*.pth
+*.onnx
+
+# Logs et rapports
+*.log
+*.txt
+!requirements.txt
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Environnements conda
+environment.yml
